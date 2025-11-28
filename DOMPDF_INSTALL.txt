@@ -1,0 +1,23 @@
+# Download and Install Dompdf
+
+Since Composer is not available on your system, follow these steps to manually install Dompdf:
+
+## Steps:
+
+1. Download Dompdf from GitHub:
+   https://github.com/dompdf/dompdf/releases/latest
+
+2. Extract the downloaded ZIP file
+
+3. Copy the extracted folder to:
+   c:\xampp\htdocs\AutoAdmission\pdf\
+
+4. Rename the folder to "dompdf"
+
+5. Verify this file exists:
+   c:\xampp\htdocs\AutoAdmission\pdf\dompdf\autoload.inc.php
+
+## Quick Download Link:
+https://github.com/dompdf/dompdf/archive/refs/tags/v2.0.4.zip
+
+After installation, the PDF generation feature will work correctly.
